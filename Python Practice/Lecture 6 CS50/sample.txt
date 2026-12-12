@@ -1,0 +1,11 @@
+Python is a popular programming language. Python is easy to read, and Python is easy to learn!
+
+Many students start with Python because the syntax is simple. A simple language lets you focus on solving problems, not on fighting the language.
+
+In CS50P, you learn to read and write files. Files can store text, and text can be read line by line. Reading a file is easy; writing a file is easy too.
+
+Is Python the best language? Some say yes. Some say no. But the best language is the one that you know, and the one that helps you build things.
+
+The quick brown fox jumps over the lazy dog. The dog did not mind, and the fox did not stay.
+
+Practice, practice, practice: the more you code, the more you learn. Do not just read the code; write the code, run the code, and break the code.
